@@ -5,4 +5,4 @@ Input:
 
 Output:
 
-<img width="1098" height="772" alt="Screenshot 2026-12-01 180541" src="https://github.com/user-attachments/assets/589d4abe-a28c-4008-8936-9bdb333d3370" />
+<img width="1169" height="837" alt="Screenshot 2026-12-01 220425" src="https://github.com/user-attachments/assets/47a78a32-bfbc-44df-8e2d-a31d0cdb6207" />
